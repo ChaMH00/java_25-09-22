@@ -1,0 +1,50 @@
+package day06;
+
+public class MultiArray02 {
+
+	public static void main(String[] args) {
+		/* 2차원 배열
+		 * 1 2 3
+		 * 4 5 6
+		 * 7 8 9
+		 * 10 11 12
+		 * 13 14 15
+		 * 
+		 */
+		int[][] arr = new int[5][3];
+		/*
+		int count = 1;
+		
+		for(int i=0; i<arr.length; i++) {
+			for(int j=0; j<arr[i].length; j++) {
+				arr[i][j] = count;
+				count++;
+			}
+		}
+		for(int i=0; i<arr.length; i++) {
+			for(int j=0; j<arr[i].length; j++) {
+				System.out.print(arr[i][j] + " ");
+			}
+			System.out.println();
+		}
+		*/
+		int cnt=0;
+		for(int i=0; i<arr.length; i++) {
+			for(int j=0; j<arr[i].length; j++) {
+				cnt++;
+				arr[i][j] = cnt;
+				System.out.println(arr[i][j]+" ");
+			}
+			System.out.println();
+		}
+		System.out.println("------------------------");
+		for(int i=0; i<arr.length; i++) {
+			for(int j=0; j<arr[i].length; j++) {
+				arr[i][j] = (int)(Math.random()*90)+10;
+				System.out.println(arr[i][j]+" ");
+			}
+			System.out.println();
+		}
+	}
+
+}
